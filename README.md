@@ -1,16 +1,71 @@
-# React + Vite
+# Dieline 3D Box Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + Three.js application that converts a 2D packaging dieline into an interactive 3D folding box with a smooth folding animation.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Upload SVG dieline
+- Automatic panel detection
+- Graph-based folding engine
+- Interactive 3D visualization
+- Smooth folding animation
+- Orbit, pan, and zoom controls
+- Responsive engineering dashboard
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- Three.js
+- React Three Fiber
+- Drei
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone <repository-url>
+cd <repository-name>
+npm install
+npm run dev
+```
+
+## Usage
+
+1. Start the development server.
+2. Upload a supported SVG dieline.
+3. View the parsed 2D layout.
+4. Watch the 3D box fold using the animation slider.
+5. Rotate, pan, and zoom the completed model.
+
+## Project Structure
+
+```
+src/
+├── components/
+├── engine/
+├── parser/
+├── styles/
+├── three/
+│   └── folding-v6/
+├── App.jsx
+└── main.jsx
+```
+
+## Technologies Used
+
+- React
+- Vite
+- Three.js
+- React Three Fiber
+- JavaScript (ES6)
+
+## Future Improvements
+
+- Support more complex dielines
+- Improved fold physics
+- Automatic box-type detection
+- Export folded model as GLTF/OBJ
+
+## Author
+
+**Injarapu sujitha devi**
