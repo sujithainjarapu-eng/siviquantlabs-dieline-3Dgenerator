@@ -1,0 +1,377 @@
+/* =========================
+   GLOBAL
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0b0f17;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+/* =========================
+   APP LAYOUT
+========================= */
+
+.app {
+  width: 100%;
+  height: 100vh;
+  background: #0b0f17;
+}
+
+.main-container {
+  display: flex;
+  height: calc(100vh - 70px);
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+}
+
+/* =========================
+   TOP SECTION
+========================= */
+
+.top-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.card {
+  background: linear-gradient(
+    180deg,
+    #1a2232 0%,
+    #141b27 100%
+  );
+
+  border: 1px solid #2d3b54;
+
+  border-radius: 16px;
+
+  padding: 20px;
+
+  min-height: 460px;
+
+  box-shadow:
+    0 0 30px rgba(0, 140, 255, 0.08),
+    inset 0 0 0 1px rgba(255,255,255,0.03);
+
+  transition: .3s;
+}
+
+.card:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 15px 40px rgba(0,0,0,.40),
+    0 0 35px rgba(70,120,255,.12);
+
+}
+
+/* =========================
+   CARD HEADER
+========================= */
+
+.card-header{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  margin-bottom:20px;
+
+}
+
+.card-header h2{
+
+  font-size:22px;
+
+  color:white;
+
+}
+
+.card-header p{
+
+  color:#8d97aa;
+
+  margin-top:5px;
+
+  font-size:13px;
+
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+
+.toolbar{
+
+  display:flex;
+
+  gap:10px;
+
+}
+
+.toolbar button{
+
+  width:42px;
+
+  height:42px;
+
+  border:none;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  color:white;
+
+  font-size:18px;
+
+  background:linear-gradient(
+      135deg,
+      #3478ff,
+      #7b3cff
+  );
+
+  transition:.25s;
+
+}
+
+.toolbar button:hover{
+
+  transform:scale(1.08);
+
+}
+
+/* =========================
+   PLACEHOLDER
+========================= */
+
+.placeholder{
+
+  height:360px;
+
+  border-radius:12px;
+
+  display:flex;
+
+  justify-content:center;
+
+  align-items:center;
+
+  color:#91a2bb;
+
+  font-size:20px;
+
+  border:1px solid #31415c;
+
+  background:
+
+    linear-gradient(#202b3d 1px, transparent 1px),
+
+    linear-gradient(
+      90deg,
+      #202b3d 1px,
+      transparent 1px
+    ),
+
+    #101621;
+
+  background-size:30px 30px;
+
+}
+
+/* =========================
+   ANIMATION PANEL
+========================= */
+
+.animation-card{
+
+  margin-top:25px;
+
+  background:linear-gradient(
+      180deg,
+      #1a2232,
+      #141b27
+  );
+
+  border:1px solid #2d3b54;
+
+  border-radius:16px;
+
+  padding:25px;
+
+}
+
+.animation-card h2{
+
+  margin-bottom:20px;
+
+  color:white;
+
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.animation-buttons{
+
+  display:flex;
+
+  gap:15px;
+
+  margin-bottom:20px;
+
+}
+
+.animation-buttons button{
+
+  padding:12px 25px;
+
+  border:none;
+
+  border-radius:10px;
+
+  cursor:pointer;
+
+  color:white;
+
+  font-weight:600;
+
+  background:linear-gradient(
+      135deg,
+      #3478ff,
+      #7b3cff
+  );
+
+  transition:.25s;
+
+}
+
+.animation-buttons button:hover{
+
+  transform:translateY(-2px);
+
+}
+
+/* =========================
+   SLIDER
+========================= */
+
+.animation-card input{
+
+  width:100%;
+
+  accent-color:#5b7cff;
+
+}
+
+/* =========================
+   LABELS
+========================= */
+
+.labels{
+
+  margin-top:18px;
+
+  display:flex;
+
+  justify-content:space-between;
+
+  color:#8d97aa;
+
+  font-size:13px;
+
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar{
+
+  width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+  background:#3f4b62;
+
+  border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+  background:#151b27;
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+.top-section{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.dashboard{
+
+padding:15px;
+
+}
+
+.card{
+
+min-height:380px;
+
+}
+
+.labels{
+
+flex-wrap:wrap;
+
+gap:10px;
+
+}
+
+}
